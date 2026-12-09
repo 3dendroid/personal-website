@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Denis Sazonov · QA → DevOps Engineer</title>
+  <meta name="description" content="Denis Sazonov, QA Engineer moving into DevOps. Kubernetes, Terraform, Ansible, Linux, CI/CD. Based in Augsburg, Germany, open to relocation.">
+  <meta name="theme-color" content="#0b0f14">
+  <meta property="og:title" content="Denis Sazonov · QA → DevOps Engineer">
+  <meta property="og:description" content="Kubernetes, Terraform, Ansible, Linux, CI/CD. Augsburg / Munich, open to relocation.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <a class="logo" href="#top" aria-label="Home"><span class="prompt">denis@augsburg</span>:<span class="path">~</span>$</a>
+    <nav aria-label="Sections">
+      <a href="#devops">devops</a>
+      <a href="#qa">qa</a>
+      <a href="#side-quests">side-quests</a>
+      <a href="#contact">contact</a>
+      <button class="term-toggle" type="button" data-open-terminal aria-label="Open terminal">&gt;_</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <p class="cmd"><span class="ps1">$</span> whoami</p>
+      <h1>Denis Sazonov</h1>
+      <p class="role"><span class="muted">QA Engineer</span> <span class="arrow">→</span> <span class="accent">DevOps Engineer</span><span class="cursor" aria-hidden="true"></span></p>
+      <p class="lead">I spent years making sure releases don't break. Now I build the infrastructure that makes them not break: Kubernetes clusters from scratch, infrastructure as code, pipelines that test before they ship.</p>
+      <ul class="stack">
+        <li>Kubernetes</li><li>Terraform</li><li>Ansible</li><li>Linux</li><li>Docker</li><li>CI/CD</li><li>Prometheus / Grafana</li><li>Python</li>
+      </ul>
+      <div class="cta">
+        <!-- TODO: put your CV at site/cv.pdf -->
+        <a class="btn primary" href="cv.pdf">Download CV</a>
+        <a class="btn" href="https://github.com/3dendroid">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/denisazonov">LinkedIn</a>
+      </div>
+      <p class="meta">📍 Augsburg, Germany · looking in Munich / Augsburg · open to relocation</p>
+    </section>
+
+    <section id="devops">
+      <h2 class="cmd"><span class="ps1">$</span> kubectl get projects -n devops</h2>
+      <div class="grid">
+        <article class="card featured">
+          <header><h3>k8s-homelab</h3><span class="status ok">Running</span></header>
+          <p>A highly available Kubernetes cluster built from scratch with kubeadm on Rocky Linux VMs. Control-plane VIP with keepalived + haproxy, plus the networking, ingress and storage stack a real cluster needs.</p>
+          <ul class="tags"><li>kubeadm</li><li>containerd</li><li>Calico</li><li>MetalLB</li><li>ingress-nginx</li><li>cert-manager</li><li>Envoy Gateway</li><li>NFS CSI</li></ul>
+          <a class="link" href="https://github.com/3dendroid/k8s-homelab">view repo →</a>
+        </article>
+        <article class="card featured">
+          <header><h3>meme-o-pedia</h3><span class="status ok">Running</span></header>
+          <p>A Go API deployed to Kubernetes the way production apps are: database, cache, object storage, monitoring, autoscaling, scheduled jobs and load tests.</p>
+          <ul class="tags"><li>Go</li><li>PostgreSQL</li><li>Redis</li><li>S3 (SeaweedFS)</li><li>Prometheus</li><li>Grafana</li><li>HPA</li><li>k6</li><li>kind</li></ul>
+          <a class="link" href="https://github.com/3dendroid/meme-o-pedia">view repo →</a>
+        </article>
+        <article class="card">
+          <header><h3>terraform-lab</h3><span class="status ok">Applied</span></header>
+          <p>AWS infrastructure with Terraform: EC2 instances bootstrapped with nginx via user_data, security groups, templatefile(), lifecycle rules and Elastic IPs.</p>
+          <ul class="tags"><li>Terraform</li><li>AWS</li><li>EC2</li></ul>
+          <a class="link" href="https://github.com/3dendroid/terraform-lab">view repo →</a>
+        </article>
+        <article class="card">
+          <header><h3>helloflaskapp</h3><span class="status ok">Pushed</span></header>
+          <p>A Flask app containerized and published to Docker Hub. Small app, the full build-and-ship loop.</p>
+          <ul class="tags"><li>Docker</li><li>Docker Hub</li><li>Python</li></ul>
+          <a class="link" href="https://github.com/3dendroid/helloflaskapp">view repo →</a>
+        </article>
+        <article class="card">
+          <header><h3>hermes-railway-template</h3><span class="status ok">Deployed</span></header>
+          <p>One-click deploy of an AI agent to Railway as a worker with persistent storage, with the infrastructure described as code.</p>
+          <ul class="tags"><li>Docker</li><li>Railway</li><li>IaC</li></ul>
+          <a class="link" href="https://github.com/3dendroid/hermes-railway-template">view repo →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="qa">
+      <h2 class="cmd"><span class="ps1">$</span> cat qa-background.md</h2>
+      <div class="split">
+        <div>
+          <p>My background is test automation. It's why I think about DevOps the way I do: <strong>if it isn't tested and automated, it isn't done.</strong></p>
+          <ul class="checks">
+            <li>UI and end-to-end test automation with Playwright and Selenium</li>
+            <li>Mobile testing with Appium</li>
+            <li>Page Object pattern, pytest, maintainable test suites</li>
+            <li>Python scripting to automate the boring parts</li>
+          </ul>
+        </div>
+        <ul class="tags big">
+          <li>Playwright (TS / Python)</li><li>Selenium</li><li>Appium</li><li>pytest</li><li>Page Objects</li><li>Git</li>
+        </ul>
+      </div>
+      <p class="more">Examples: <a href="https://github.com/3dendroid/seekers-store-tests">seekers-store-tests</a> · <a href="https://github.com/3dendroid/autotests-ui">autotests-ui</a> · <a href="https://github.com/3dendroid/appium">appium</a></p>
+    </section>
+
+    <section id="side-quests">
+      <h2 class="cmd"><span class="ps1">$</span> ls ~/side-quests</h2>
+      <p class="muted">Things I build for fun. Games, bots, tools.</p>
+      <div class="grid small">
+        <a class="card quest" href="https://github.com/3dendroid/return-home"><span class="emoji" aria-hidden="true">🎮</span><h3>return-home</h3><p>Browser game about a winter night walk home. Canvas 2D, Web Audio, no frameworks.</p></a>
+        <a class="card quest" href="https://github.com/3dendroid/quiz"><span class="emoji" aria-hidden="true">🧩</span><h3>quiz</h3><p>A browser quiz in plain JavaScript.</p></a>
+        <a class="card quest" href="https://github.com/3dendroid/Comment-Wall"><span class="emoji" aria-hidden="true">💬</span><h3>Comment-Wall</h3><p>A public comment wall for everyone. TypeScript.</p></a>
+        <a class="card quest" href="https://github.com/3dendroid/AI-telegram-bot"><span class="emoji" aria-hidden="true">🤖</span><h3>AI-telegram-bot</h3><p>A Telegram bot backed by an AI model. Plus weather and currency bots, one hosted on AWS.</p></a>
+        <a class="card quest" href="https://github.com/3dendroid/Video_GREP"><span class="emoji" aria-hidden="true">🎬</span><h3>Video_GREP</h3><p>Cuts short clips out of videos wherever a chosen word is spoken.</p></a>
+        <a class="card quest" href="https://github.com/3dendroid/afk_idle"><span class="emoji" aria-hidden="true">🖱️</span><h3>afk_idle</h3><p>Desktop app that nudges the cursor so your status stays active.</p></a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="cmd"><span class="ps1">$</span> cat contact.txt</h2>
+      <p class="lead">Looking for a <span class="accent">Junior / Mid DevOps</span> role in Munich, Augsburg or remote in Germany. Open to relocation.</p>
+      <div class="cta">
+        <!-- TODO: add <a class="btn primary" href="mailto:you@example.com">Email me</a> -->
+        <a class="btn primary" href="https://www.linkedin.com/in/denisazonov">Message me on LinkedIn</a>
+        <a class="btn" href="https://github.com/3dendroid">GitHub</a>
+        <a class="btn" href="cv.pdf">CV (PDF)</a>
+      </div>
+      <p class="hint">Psst. Press <kbd>~</kbd> to open the terminal.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Plain HTML/CSS/JS. Validated and link-checked in CI before every deploy with GitHub Actions. <a href="https://github.com/3dendroid/personal-website">Source</a></p>
+  </footer>
+
+  <div class="terminal" id="terminal" role="dialog" aria-modal="true" aria-label="Terminal" hidden>
+    <div class="term-bar">
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>denis@augsburg: ~</span>
+      <button type="button" data-close-terminal aria-label="Close terminal">×</button>
+    </div>
+    <div class="term-out" id="term-out" aria-live="polite"></div>
+    <form class="term-in" id="term-form">
+      <label for="term-input"><span class="ps1">$</span></label>
+      <input id="term-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <button type="submit" class="visually-hidden">Run</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

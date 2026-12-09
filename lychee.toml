@@ -1,0 +1,4 @@
+# LinkedIn answers 999 to bots; GitHub may rate-limit with 429.
+accept = [200, 429, 999]
+# TODO: remove once site/cv.pdf is committed
+exclude = ['cv\.pdf$']
