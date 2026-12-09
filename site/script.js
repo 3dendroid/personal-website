@@ -90,8 +90,10 @@ input.addEventListener('keydown', (e) => {
 
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && !term.hidden) return closeTerm();
-  const typing = ['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName);
-  if ((e.key === '~' || e.key === '`') && !typing) {
+  if (e.key !== '~' && e.key !== '`') return;
+  // ~ toggles the terminal, also while typing in it; other inputs keep the key.
+  const inOtherInput = ['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName) && document.activeElement !== input;
+  if (!inOtherInput) {
     e.preventDefault();
     term.hidden ? openTerm() : closeTerm();
   }
