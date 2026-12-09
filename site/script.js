@@ -34,9 +34,10 @@ python        Running   years`,
 meme-o-pedia             Go app on k8s: Postgres, Redis, S3, Grafana, HPA
 terraform-lab            AWS EC2 with Terraform
 helloflaskapp            Flask → Docker → Docker Hub
+comment-wall             live Flask app: CI, Playwright, k8s manifests
 hermes-railway-template  AI agent deploy to Railway, IaC
 → scroll to #devops for links`,
-  'side-quests': () => 'return-home  quiz  Comment-Wall  AI-telegram-bot  Video_GREP  afk_idle',
+  'side-quests': () => 'return-home  quiz  AI-telegram-bot  Video_GREP  afk_idle',
   contact: () => 'LinkedIn: linkedin.com/in/denisazonov\nGitHub:   github.com/3dendroid',
   cv: () => { window.open('cv.pdf', '_blank'); return 'opening cv.pdf ...'; },
   'sudo hire-me': () => '[sudo] password for recruiter: ********\nPermission granted. Let\'s talk → contact',
