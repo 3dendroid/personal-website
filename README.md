@@ -17,5 +17,4 @@ Repo **Settings → Pages → Source: GitHub Actions**.
 
 ## TODO
 
-- Add `site/cv.pdf`, then remove the `cv.pdf` exclude in `lychee.toml`.
 - Add an email button in the contact section (`site/index.html`).
